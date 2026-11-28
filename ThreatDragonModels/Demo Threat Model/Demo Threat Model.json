@@ -2,7 +2,7 @@
   "version": "2.5.0",
   "summary": {
     "title": "Demo Threat Model",
-    "owner": "Abhishek",
+    "owner": "Nanda",
     "description": "Learning Threat Modeling",
     "id": 0
   },
@@ -337,7 +337,7 @@
       }
     ],
     "diagramTop": 2,
-    "reviewer": "Veeramalla",
+    "reviewer": "Kumar",
     "threatTop": 0
   }
 }
